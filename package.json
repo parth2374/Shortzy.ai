@@ -1,0 +1,47 @@
+{
+  "name": "shortzy.ai",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@deepgram/sdk": "^3.11.2",
+    "@google/generative-ai": "^0.22.0",
+    "@headlessui/react": "^2.2.0",
+    "@radix-ui/react-dialog": "^1.1.6",
+    "@radix-ui/react-separator": "^1.1.2",
+    "@radix-ui/react-slot": "^1.1.2",
+    "@radix-ui/react-tabs": "^1.1.3",
+    "@radix-ui/react-tooltip": "^1.1.8",
+    "@remotion/cli": "4.0.278",
+    "@remotion/cloudrun": "4.0.278",
+    "axios": "^1.7.9",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "convex": "^1.19.2",
+    "country-flag-icons": "^1.5.18",
+    "firebase": "^11.3.1",
+    "gsap": "^3.12.7",
+    "inngest": "^3.31.11",
+    "lucide-react": "^0.475.0",
+    "moment": "^2.30.1",
+    "next": "15.1.7",
+    "next-themes": "^0.4.6",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-icons": "^5.5.0",
+    "remotion": "4.0.278",
+    "sonner": "^2.0.1",
+    "swiper": "^11.2.4",
+    "tailwind-merge": "^3.0.1",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1"
+  }
+}
