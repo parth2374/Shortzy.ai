@@ -49,6 +49,8 @@ function CreateNewVideo() {
 			return;
 		}
 
+		router.push('/dashboard')
+
 		setLoading(true)
 
 		// Save video data first
